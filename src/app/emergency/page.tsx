@@ -82,7 +82,7 @@ export default function EmergencyPage() {
           ]}
           buttonAnimation="slide-up"
           background={{ variant: "floatingGradient" }}
-          imageSrc="http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg?_wi=3"
           imageAlt="Emergency first aid guidance and response protocols"
         />
       </div>
