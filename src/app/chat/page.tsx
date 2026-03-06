@@ -79,7 +79,7 @@ export default function ChatPage() {
           ]}
           buttonAnimation="slide-up"
           background={{ variant: "canvas-reveal" }}
-          imageSrc="http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg"
+          imageSrc="http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg?_wi=3"
           imageAlt="Chat interface for asking pet health questions"
         />
       </div>
@@ -94,30 +94,30 @@ export default function ChatPage() {
               title: "Describe Your Pet's Situation",              description:
                 "Simply tell us about your pet, their symptoms, or the situation they're in. Include as much detail as you're comfortable sharing.",              phoneOne: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg",                imageAlt: "Typing pet health question"},
+                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg?_wi=4",                imageAlt: "Typing pet health question"},
               phoneTwo: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg",                imageAlt: "Submit your question"},
+                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg?_wi=5",                imageAlt: "Submit your question"},
             },
             {
               id: 2,
               title: "Get Structured Guidance",              description:
                 "Our AI analyzes the information and provides step-by-step guidance covering possible causes, first aid measures, safe remedies, and veterinary recommendations.",              phoneOne: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg",                imageAlt: "Receiving guidance response"},
+                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg?_wi=6",                imageAlt: "Receiving guidance response"},
               phoneTwo: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg",                imageAlt: "Detailed recommendations"},
+                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg?_wi=7",                imageAlt: "Detailed recommendations"},
             },
             {
               id: 3,
               title: "Upload Photos for Visual Analysis",              description:
                 "Optionally upload photos of your pet's injury or condition. Our AI analyzes visual symptoms and provides more targeted guidance.",              phoneOne: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/people-taking-photo-mobile-phone-he-chose-picture-from-gallery-use_1150-51073.jpg",                imageAlt: "Photo upload interface"},
+                  "http://img.b2bpic.net/free-vector/people-taking-photo-mobile-phone-he-chose-picture-from-gallery-use_1150-51073.jpg?_wi=3",                imageAlt: "Photo upload interface"},
               phoneTwo: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/people-taking-photo-mobile-phone-he-chose-picture-from-gallery-use_1150-51073.jpg",                imageAlt: "Photo analysis results"},
+                  "http://img.b2bpic.net/free-vector/people-taking-photo-mobile-phone-he-chose-picture-from-gallery-use_1150-51073.jpg?_wi=4",                imageAlt: "Photo analysis results"},
             },
           ]}
           showStepNumbers={true}
