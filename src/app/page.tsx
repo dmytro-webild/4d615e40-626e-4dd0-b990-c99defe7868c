@@ -10,7 +10,7 @@ import MetricCardTwo from "@/components/sections/metrics/MetricCardTwo";
 import TestimonialCardTwo from "@/components/sections/testimonial/TestimonialCardTwo";
 import ContactCenter from "@/components/sections/contact/ContactCenter";
 import FooterBaseReveal from "@/components/sections/footer/FooterBaseReveal";
-import { Heart, Zap, TrendingUp, MessageCircle, Mail, HelpCircle } from "lucide-react";
+import { Heart, Zap, TrendingUp, MessageCircle, Mail, Shield, Clock, Lightbulb, Activity } from "lucide-react";
 
 export default function HomePage() {
   const navItems = [
@@ -101,43 +101,71 @@ export default function HomePage() {
               title: "AI Chat Assistant",              description:
                 "Ask questions about your pet's symptoms and get structured guidance on possible causes, immediate first aid, safe home remedies, and when to visit a veterinarian.",              phoneOne: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg?_wi=1",                imageAlt: "Chat interface for pet health questions"},
+                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg?_wi=1",                imageAlt: "Chat interface for pet health questions"
+              },
               phoneTwo: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg?_wi=2",                imageAlt: "Chat interface response view"},
+                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg?_wi=2",                imageAlt: "Chat interface response view"
+              },
             },
             {
               id: 2,
               title: "Image Upload Analysis",              description:
                 "Upload photos of your injured or sick animal for AI-powered analysis. Receive visual symptom assessment and personalized guidance based on what the AI observes.",              phoneOne: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/people-taking-photo-mobile-phone-he-chose-picture-from-gallery-use_1150-51073.jpg?_wi=1",                imageAlt: "Image upload interface"},
+                  "http://img.b2bpic.net/free-vector/people-taking-photo-mobile-phone-he-chose-picture-from-gallery-use_1150-51073.jpg?_wi=1",                imageAlt: "Image upload interface"
+              },
               phoneTwo: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/people-taking-photo-mobile-phone-he-chose-picture-from-gallery-use_1150-51073.jpg?_wi=2",                imageAlt: "Image analysis results"},
+                  "http://img.b2bpic.net/free-vector/people-taking-photo-mobile-phone-he-chose-picture-from-gallery-use_1150-51073.jpg?_wi=2",                imageAlt: "Image analysis results"
+              },
             },
             {
               id: 3,
               title: "Stray Animal Helper",              description:
                 "Found an injured stray? Step-by-step guidance on how to safely approach, provide first aid, and connect with local rescue services and veterinarians.",              phoneOne: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-photo/girl-plays-with-domestic-rabbit-street-pet-concept_169016-59297.jpg?_wi=1",                imageAlt: "Stray animal care guidance"},
+                  "http://img.b2bpic.net/free-photo/girl-plays-with-domestic-rabbit-street-pet-concept_169016-59297.jpg?_wi=1",                imageAlt: "Stray animal care guidance"
+              },
               phoneTwo: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-photo/girl-plays-with-domestic-rabbit-street-pet-concept_169016-59297.jpg?_wi=2",                imageAlt: "Connecting with rescue services"},
+                  "http://img.b2bpic.net/free-photo/girl-plays-with-domestic-rabbit-street-pet-concept_169016-59297.jpg?_wi=2",                imageAlt: "Connecting with rescue services"
+              },
             },
             {
               id: 4,
               title: "Emergency Detection",              description:
                 "Our AI immediately recognizes serious symptoms like heavy bleeding, seizures, or poisoning and prioritizes urgent veterinary care recommendations.",              phoneOne: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg?_wi=1",                imageAlt: "Emergency alert interface"},
+                  "http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg?_wi=1",                imageAlt: "Emergency alert interface"
+              },
               phoneTwo: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg?_wi=2",                imageAlt: "Emergency priority recommendations"},
+                  "http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg?_wi=2",                imageAlt: "Emergency priority recommendations"
+              },
             },
           ]}
           showStepNumbers={true}
+          textboxLayout="default"
+          animationType="slide-up"
+          useInvertedBackground={false}
+        />
+      </div>
+
+      <div id="benefits" data-section="benefits">
+        <MetricCardTwo
+          title="Why Pet Owners Trust Us"
+          description="Key benefits that make us your go-to pet health companion"
+          tag="Our Advantages"
+          tagIcon={Shield}
+          tagAnimation="slide-up"
+          metrics={[
+            { id: "1", value: "24/7", description: "Instant Availability" },
+            { id: "2", value: "AI-Powered", description: "Smart Analysis" },
+            { id: "3", value: "Safe First Aid", description: "Vet-Approved Guidance" },
+            { id: "4", value: "Quick Response", description: "Seconds to Solutions" },
+          ]}
+          gridVariant="uniform-all-items-equal"
           textboxLayout="default"
           animationType="slide-up"
           useInvertedBackground={false}
