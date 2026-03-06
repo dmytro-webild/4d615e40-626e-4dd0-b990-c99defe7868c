@@ -98,6 +98,18 @@ export default function HomePage() {
           features={[
             {
               id: 1,
+              title: "Emergency Detection",              description:
+                "Our AI immediately recognizes serious symptoms like heavy bleeding, seizures, or poisoning and prioritizes urgent veterinary care recommendations.",              phoneOne: {
+                imageSrc:
+                  "http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg?_wi=1",                imageAlt: "Emergency alert interface"
+              },
+              phoneTwo: {
+                imageSrc:
+                  "http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg?_wi=2",                imageAlt: "Emergency priority recommendations"
+              },
+            },
+            {
+              id: 2,
               title: "AI Chat Assistant",              description:
                 "Ask questions about your pet's symptoms and get structured guidance on possible causes, immediate first aid, safe home remedies, and when to visit a veterinarian.",              phoneOne: {
                 imageSrc:
@@ -109,7 +121,7 @@ export default function HomePage() {
               },
             },
             {
-              id: 2,
+              id: 3,
               title: "Image Upload Analysis",              description:
                 "Upload photos of your injured or sick animal for AI-powered analysis. Receive visual symptom assessment and personalized guidance based on what the AI observes.",              phoneOne: {
                 imageSrc:
@@ -121,7 +133,7 @@ export default function HomePage() {
               },
             },
             {
-              id: 3,
+              id: 4,
               title: "Stray Animal Helper",              description:
                 "Found an injured stray? Step-by-step guidance on how to safely approach, provide first aid, and connect with local rescue services and veterinarians.",              phoneOne: {
                 imageSrc:
@@ -130,18 +142,6 @@ export default function HomePage() {
               phoneTwo: {
                 imageSrc:
                   "http://img.b2bpic.net/free-photo/girl-plays-with-domestic-rabbit-street-pet-concept_169016-59297.jpg?_wi=2",                imageAlt: "Connecting with rescue services"
-              },
-            },
-            {
-              id: 4,
-              title: "Emergency Detection",              description:
-                "Our AI immediately recognizes serious symptoms like heavy bleeding, seizures, or poisoning and prioritizes urgent veterinary care recommendations.",              phoneOne: {
-                imageSrc:
-                  "http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg?_wi=1",                imageAlt: "Emergency alert interface"
-              },
-              phoneTwo: {
-                imageSrc:
-                  "http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg?_wi=2",                imageAlt: "Emergency priority recommendations"
               },
             },
           ]}
