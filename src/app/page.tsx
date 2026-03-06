@@ -101,40 +101,40 @@ export default function HomePage() {
               title: "AI Chat Assistant",              description:
                 "Ask questions about your pet's symptoms and get structured guidance on possible causes, immediate first aid, safe home remedies, and when to visit a veterinarian.",              phoneOne: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg",                imageAlt: "Chat interface for pet health questions"},
+                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg?_wi=1",                imageAlt: "Chat interface for pet health questions"},
               phoneTwo: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg",                imageAlt: "Chat interface response view"},
+                  "http://img.b2bpic.net/free-vector/dating-app-chat-interface-template-set_23-2148530299.jpg?_wi=2",                imageAlt: "Chat interface response view"},
             },
             {
               id: 2,
               title: "Image Upload Analysis",              description:
                 "Upload photos of your injured or sick animal for AI-powered analysis. Receive visual symptom assessment and personalized guidance based on what the AI observes.",              phoneOne: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/people-taking-photo-mobile-phone-he-chose-picture-from-gallery-use_1150-51073.jpg",                imageAlt: "Image upload interface"},
+                  "http://img.b2bpic.net/free-vector/people-taking-photo-mobile-phone-he-chose-picture-from-gallery-use_1150-51073.jpg?_wi=1",                imageAlt: "Image upload interface"},
               phoneTwo: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-vector/people-taking-photo-mobile-phone-he-chose-picture-from-gallery-use_1150-51073.jpg",                imageAlt: "Image analysis results"},
+                  "http://img.b2bpic.net/free-vector/people-taking-photo-mobile-phone-he-chose-picture-from-gallery-use_1150-51073.jpg?_wi=2",                imageAlt: "Image analysis results"},
             },
             {
               id: 3,
               title: "Stray Animal Helper",              description:
                 "Found an injured stray? Step-by-step guidance on how to safely approach, provide first aid, and connect with local rescue services and veterinarians.",              phoneOne: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-photo/girl-plays-with-domestic-rabbit-street-pet-concept_169016-59297.jpg",                imageAlt: "Stray animal care guidance"},
+                  "http://img.b2bpic.net/free-photo/girl-plays-with-domestic-rabbit-street-pet-concept_169016-59297.jpg?_wi=1",                imageAlt: "Stray animal care guidance"},
               phoneTwo: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-photo/girl-plays-with-domestic-rabbit-street-pet-concept_169016-59297.jpg",                imageAlt: "Connecting with rescue services"},
+                  "http://img.b2bpic.net/free-photo/girl-plays-with-domestic-rabbit-street-pet-concept_169016-59297.jpg?_wi=2",                imageAlt: "Connecting with rescue services"},
             },
             {
               id: 4,
               title: "Emergency Detection",              description:
                 "Our AI immediately recognizes serious symptoms like heavy bleeding, seizures, or poisoning and prioritizes urgent veterinary care recommendations.",              phoneOne: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg",                imageAlt: "Emergency alert interface"},
+                  "http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg?_wi=1",                imageAlt: "Emergency alert interface"},
               phoneTwo: {
                 imageSrc:
-                  "http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg",                imageAlt: "Emergency priority recommendations"},
+                  "http://img.b2bpic.net/free-photo/emergency-call-urgent-accidental-hotline-paramedic-concept_53876-125088.jpg?_wi=2",                imageAlt: "Emergency priority recommendations"},
             },
           ]}
           showStepNumbers={true}
@@ -187,15 +187,15 @@ export default function HomePage() {
             {
               id: "1",              name: "Maria Garcia",              role: "Dog Owner",              testimonial:
                 "When my golden retriever got injured, this platform gave me clear first aid steps while I waited for the vet. It was incredibly reassuring and the guidance was so easy to follow.",              imageSrc:
-                "http://img.b2bpic.net/free-photo/experienced-florist-holding-dog-smiles_23-2148435668.jpg",              imageAlt: "Maria Garcia, satisfied pet owner"},
+                "http://img.b2bpic.net/free-photo/experienced-florist-holding-dog-smiles_23-2148435668.jpg?_wi=1",              imageAlt: "Maria Garcia, satisfied pet owner"},
             {
               id: "2",              name: "James Chen",              role: "Cat Parent",              testimonial:
                 "The image upload feature helped me understand what was wrong with my cat before the vet appointment. Knowing what to expect made the experience less stressful for both of us.",              imageSrc:
-                "http://img.b2bpic.net/free-photo/woman-showing-ok-sign_23-2148990150.jpg",              imageAlt: "James Chen, happy customer"},
+                "http://img.b2bpic.net/free-photo/woman-showing-ok-sign_23-2148990150.jpg?_wi=1",              imageAlt: "James Chen, happy customer"},
             {
               id: "3",              name: "Sarah Williams",              role: "Veterinary Assistant",              testimonial:
                 "I recommended this to pet owner clients. It's safe, accurate, and doesn't replace veterinary care—it just empowers people to help their pets better in emergencies.",              imageSrc:
-                "http://img.b2bpic.net/free-photo/smiling-middle-aged-attractive-woman-showing-thumb-up-outdoors_1262-12526.jpg",              imageAlt: "Sarah Williams, veterinary professional"},
+                "http://img.b2bpic.net/free-photo/smiling-middle-aged-attractive-woman-showing-thumb-up-outdoors_1262-12526.jpg?_wi=1",              imageAlt: "Sarah Williams, veterinary professional"},
             {
               id: "4",              name: "Ahmed Patel",              role: "Animal Rescue Volunteer",              testimonial:
                 "The stray animal guide has been invaluable. I've used it multiple times to help injured animals safely and connect them with local vets. It's a game-changer for rescue work.",              imageSrc:
