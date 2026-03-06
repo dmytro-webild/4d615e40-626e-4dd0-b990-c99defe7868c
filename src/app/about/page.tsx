@@ -114,7 +114,7 @@ export default function AboutPage() {
               testimonial:
                 "I recommend this platform to my clients. It provides accurate first aid guidance that helps owners respond appropriately before reaching our clinic. It's a valuable tool that respects the importance of professional veterinary care.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/experienced-florist-holding-dog-smiles_23-2148435668.jpg",
+                "http://img.b2bpic.net/free-photo/experienced-florist-holding-dog-smiles_23-2148435668.jpg?_wi=2",
               imageAlt: "Dr. Jennifer Martinez, veterinarian",
             },
             {
@@ -124,7 +124,7 @@ export default function AboutPage() {
               testimonial:
                 "Our rescue organization uses PetCare AI for initial assessment of injured animals. The emergency detection feature has helped us prioritize which animals need immediate critical care. It's an invaluable resource.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/woman-showing-ok-sign_23-2148990150.jpg",
+                "http://img.b2bpic.net/free-photo/woman-showing-ok-sign_23-2148990150.jpg?_wi=2",
               imageAlt: "Thomas Lee, animal rescue director",
             },
             {
@@ -134,7 +134,7 @@ export default function AboutPage() {
               testimonial:
                 "The platform's commitment to safety and accuracy is commendable. It never tries to replace veterinary diagnosis but instead empowers owners to provide better immediate care. That's exactly what's needed.",
               imageSrc:
-                "http://img.b2bpic.net/free-photo/smiling-middle-aged-attractive-woman-showing-thumb-up-outdoors_1262-12526.jpg",
+                "http://img.b2bpic.net/free-photo/smiling-middle-aged-attractive-woman-showing-thumb-up-outdoors_1262-12526.jpg?_wi=2",
               imageAlt: "Dr. Priya Sharma, veterinary surgeon",
             },
           ]}
