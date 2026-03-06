@@ -1,76 +1,25 @@
 import type { Metadata } from "next";
-import { Halant } from "next/font/google";
-import { Inter } from "next/font/google";
-import { Mulish } from "next/font/google";
+import { DM_Sans } from "next/font/google";
+import "./styles/variables.css";
 import "./globals.css";
-import { ServiceWrapper } from "@/components/ServiceWrapper";
-import Tag from "@/tag/Tag";
 
-const halant = Halant({
-  variable: "--font-halant",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
-});
-
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin"],
-});
-
-const mulish = Mulish({
-  variable: "--font-mulish",
-  subsets: ["latin"],
+const dmSans = DM_Sans({
+  variable: "--font-dm-sans",  subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "AI Pet Health Assistant - Emergency First Aid Guidance for Pets",
-  description: "Get immediate, safe first aid guidance for dogs, cats, and other pets. AI-powered chat, image analysis, and emergency detection 24/7. Always consult a veterinarian.",
-  keywords: "pet first aid, pet health, veterinary guidance, emergency pet care, pet assistant, animal care, dog health, cat health, pet safety",
-  metadataBase: new URL("https://petcare-ai.example.com"),
-  alternates: {
-    canonical: "https://petcare-ai.example.com",
-  },
-  openGraph: {
-    title: "PetCare AI - Trusted Pet Health Guidance",
-    description: "Immediate first aid advice for your pets. Get safe, easy-to-understand guidance 24/7 while your veterinarian is being reached.",
-    url: "https://petcare-ai.example.com",
-    siteName: "PetCare AI",
-    type: "website",
-    images: [
-      {
-        url: "http://img.b2bpic.net/free-photo/beautiful-sad-woman-saying-goodbye-her-old-german-shepherd-professional-male-veterinarian-preparing-ready-put-down-sick-dog_662251-2307.jpg",
-        alt: "AI Pet Health Assistant - Safe first aid guidance for pets",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "PetCare AI - Pet Health Assistant",
-    description: "24/7 AI-powered first aid guidance for your pets. Safe, trusted, and designed to complement veterinary care.",
-    images: [
-      "http://img.b2bpic.net/free-photo/beautiful-sad-woman-saying-goodbye-her-old-german-shepherd-professional-male-veterinarian-preparing-ready-put-down-sick-dog_662251-2307.jpg",
-    ],
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
-};
+  title: "PetCare AI",  description: "AI-powered pet health guidance and emergency first aid assistant"};
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <ServiceWrapper>
-        <body
-          className={`${halant.variable} ${inter.variable} ${mulish.variable} antialiased`}
-        >
-          <Tag />
-          {children}
-        
+    <html lang="en">
+      <body className={dmSans.variable}>
+        {children}
+      
         <script
           dangerouslySetInnerHTML={{
             __html: `
@@ -1438,7 +1387,6 @@ export default function RootLayout({
           }}
         />
       </body>
-      </ServiceWrapper>
     </html>
   );
 }

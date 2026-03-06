@@ -94,22 +94,28 @@ export default function ResourcesPage() {
           faqs={[
             {
               id: "1",              title: "What animals can I get help for?",              content:
-                "We support guidance for dogs, cats, cows, goats, rabbits, horses, and many other common domestic pets. You can also get help for injured stray animals by simply describing the animal and its symptoms in our chat."},
+                "We support guidance for dogs, cats, cows, goats, rabbits, horses, and many other common domestic pets. You can also get help for injured stray animals by simply describing the animal and its symptoms in our chat."
+            },
             {
               id: "2",              title: "How do I know if it's a real emergency?",              content:
-                "Real emergencies include: severe bleeding, difficulty breathing, unconsciousness, seizures, poisoning, severe trauma, inability to move limbs, or signs of shock (pale gums, rapid heartbeat, letharness). When in doubt, contact your veterinarian or emergency vet clinic."},
+                "Real emergencies include: severe bleeding, difficulty breathing, unconsciousness, seizures, poisoning, severe trauma, inability to move limbs, or signs of shock (pale gums, rapid heartbeat, letharness). When in doubt, contact your veterinarian or emergency vet clinic."
+            },
             {
               id: "3",              title: "Should I call a vet first or use the chat?",              content:
-                "If you suspect a life-threatening emergency, call your veterinarian or emergency clinic immediately. Use our chat for non-emergency questions, to understand symptoms, or to get initial guidance while arranging veterinary care."},
+                "If you suspect a life-threatening emergency, call your veterinarian or emergency clinic immediately. Use our chat for non-emergency questions, to understand symptoms, or to get initial guidance while arranging veterinary care."
+            },
             {
               id: "4",              title: "How often should I get my pet vaccinated?",              content:
-                "Vaccination schedules vary by age, species, and lifestyle. Generally: puppies and kittens need 3-4 doses 3-4 weeks apart, then boosters annually or every 3 years depending on the vaccine. Ask your veterinarian for a personalized vaccination plan."},
+                "Vaccination schedules vary by age, species, and lifestyle. Generally: puppies and kittens need 3-4 doses 3-4 weeks apart, then boosters annually or every 3 years depending on the vaccine. Ask your veterinarian for a personalized vaccination plan."
+            },
             {
               id: "5",              title: "What should I keep in a pet first aid kit?",              content:
-                "Essential items: sterile gauze pads, adhesive bandages, antibiotic ointment, tweezers (for splinters), saline solution, cotton balls, elastic bandage, ice pack, thermometer, and any prescribed medications. Keep a list of emergency vet contact numbers easily accessible."},
+                "Essential items: sterile gauze pads, adhesive bandages, antibiotic ointment, tweezers (for splinters), saline solution, cotton balls, elastic bandage, ice pack, thermometer, and any prescribed medications. Keep a list of emergency vet contact numbers easily accessible."
+            },
             {
               id: "6",              title: "How can I help an injured stray animal?",              content:
-                "Approach slowly and speak calmly. If the animal is aggressive or very scared, maintain distance and call local animal control or a rescue organization. If it's safe, gently place the animal in a carrier or box. Use our stray helper feature for step-by-step guidance, then locate an emergency vet to check for injury and microchip."},
+                "Approach slowly and speak calmly. If the animal is aggressive or very scared, maintain distance and call local animal control or a rescue organization. If it's safe, gently place the animal in a carrier or box. Use our stray helper feature for step-by-step guidance, then locate an emergency vet to check for injury and microchip."
+            },
           ]}
           textboxLayout="default"
           useInvertedBackground={false}
