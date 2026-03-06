@@ -7,7 +7,7 @@ import HeroBillboardScroll from "@/components/sections/hero/HeroBillboardScroll"
 import InlineImageSplitTextAbout from "@/components/sections/about/InlineImageSplitTextAbout";
 import TestimonialCardTwo from "@/components/sections/testimonial/TestimonialCardTwo";
 import FooterBaseReveal from "@/components/sections/footer/FooterBaseReveal";
-import { Heart, MessageCircle } from "lucide-react";
+import { Heart, MessageCircle, Award, Lightbulb } from "lucide-react";
 
 export default function AboutPage() {
   const navItems = [
