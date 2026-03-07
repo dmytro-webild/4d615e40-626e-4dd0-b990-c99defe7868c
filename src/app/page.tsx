@@ -74,7 +74,7 @@ export default function HomePage() {
           title="Pet Health Guidance, Instantly"
           description="Get safe, easy-to-understand first aid advice for dogs, cats, and other pets. Our AI assistant provides immediate guidance while your veterinarian is being reached."
           tag="AI-Powered Pet Care"
-          tagIcon={Heart}
+          tagIcon={Clock}
           tagAnimation="slide-up"
           buttons={[
             { text: "Emergency Guide", href: "/emergency" },
