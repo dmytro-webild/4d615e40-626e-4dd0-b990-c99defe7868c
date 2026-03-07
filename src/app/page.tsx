@@ -184,26 +184,6 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="metrics" data-section="metrics">
-        <MetricCardTwo
-          title="Trusted by Pet Owners Worldwide"
-          description="Join thousands of people helping their pets safely"
-          tag="Impact Metrics"
-          tagIcon={TrendingUp}
-          tagAnimation="slide-up"
-          metrics={[
-            { id: "1", value: "50K+", description: "Pet Owners Helped" },
-            { id: "2", value: "100+", description: "Animal Types Supported" },
-            { id: "3", value: "24/7", description: "Instant Guidance Available" },
-            { id: "4", value: "98%", description: "Safety-Focused Advice" },
-          ]}
-          gridVariant="uniform-all-items-equal"
-          textboxLayout="default"
-          animationType="slide-up"
-          useInvertedBackground={false}
-        />
-      </div>
-
       <div id="testimonials" data-section="testimonials">
         <TestimonialCardTwo
           title="What Pet Owners Say"
